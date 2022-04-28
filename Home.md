@@ -1,5 +1,6 @@
 # Shadowrocket Tutorial for Web3.0
-## Shadowrocket Config Rules
+
+### Shadowrocket Config Rules
 
 <table>
   <tbody>
@@ -16,7 +17,7 @@ Rules:
 https://raw.githubusercontent.com/bitruss/shadowrocket-web3-rules/main/web3_list.conf
 ```
 
-## GeoLite2 Database
+### GeoLite2 Database
 
 <table>
   <tbody>
