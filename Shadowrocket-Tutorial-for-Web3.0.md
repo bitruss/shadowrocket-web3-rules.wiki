@@ -1,3 +1,5 @@
+## Shadowrocket Config Rules
+
 <table>
   <tbody>
     <tr>
@@ -7,9 +9,27 @@
   </tbody>
 </table>
 
-
 Rules:
 
 ```
 https://raw.githubusercontent.com/bitruss/shadowrocket-web3-rules/main/web3_list.conf
+```
+
+## GeoLite2 Database
+
+<table>
+  <tbody>
+    <tr>
+    <td><img src="https://user-images.githubusercontent.com/46369948/165782171-46093209-805a-4688-ac4d-63e3cbcd8b4f.jpeg" width="350"/></td>
+    <td ><img src="https://user-images.githubusercontent.com/46369948/165782190-3f541eeb-71bc-4c2c-a33e-898731d79172.PNG" width="350"/></td>
+    </tr>
+  </tbody>
+</table>
+
+GeoIP2 Database: https://github.com/Hackl0us/GeoIP2-CN
+
+Country.mmdb:
+
+```
+https://github.com/Hackl0us/GeoIP2-CN/raw/release/Country.mmdb
 ```
